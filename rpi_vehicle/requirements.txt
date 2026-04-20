@@ -1,0 +1,5 @@
+pyserial>=3.5
+pynmea2>=1.19.0
+# picamera2 instaluj z apt: sudo apt install python3-picamera2
+# opencv-python jako fallback dla kamer USB (albo python3-opencv z apt)
+opencv-python>=4.8.0
